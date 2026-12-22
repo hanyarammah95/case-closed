@@ -1,1 +1,1 @@
-{"cleanUrls":true}
+{"cleanUrls":true,"redirects":[{"source":"/(employee|investigator|admin)","has":[{"type":"host","value":".*(?:employee|investigator|admin).*"}],"destination":"/","permanent":false}],"rewrites":[{"source":"/","has":[{"type":"host","value":".*employee.*"}],"destination":"/employee"},{"source":"/","has":[{"type":"host","value":".*investigator.*"}],"destination":"/investigator"},{"source":"/","has":[{"type":"host","value":".*admin.*"}],"destination":"/admin"}]}
